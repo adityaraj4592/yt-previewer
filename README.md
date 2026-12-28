@@ -19,7 +19,7 @@ A frontend web app that lets creators preview how their YouTube thumbnail and ti
 
 ## Run Locally
 ```bash
-git clone [https://github.com/adityaraj4592/yt-previewer.git](https://github.com/adityaraj4592/yt-previewer.git)
+git clone https://github.com/adityaraj4592/yt-previewer.git
 cd yt-previewer
 npm install
 npm run dev
