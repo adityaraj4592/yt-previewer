@@ -1,9 +1,9 @@
-# ThumbCheck — YouTube Thumbnail & Title Previewer
+# ThumbCheck : YouTube Thumbnail & Title Previewer
 
 A frontend web app that lets creators preview how their YouTube thumbnail and title will actually look in a live Home Feed before publishing.
 
 ## Live Demo
-[Add your Vercel link here after deployment]
+https://yt-previewer-flame.vercel.app/
 
 ## What it does
 - **Real Feed Simulation:** Places your video alongside 5 realistic videos so you can check if your thumbnail stands out.
